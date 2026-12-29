@@ -1,7 +1,5 @@
 **[Join Echo's Falcon Works Discord](https://discord.com/invite/Rv9mefpuxU)**
 
-# Line Jet - Electronic Flight Bag for F-16C
-
 A working tablet on the pilot's right knee in the DCS F-16C, with your kneeboard pages, airport charts, notes, ground crew, calculator and takeoff and landing data.
 
 ![Airport chart on the tablet](https://github.com/user-attachments/assets/f38dd788-0fb9-473a-83e3-c2cc84abc9c9)
